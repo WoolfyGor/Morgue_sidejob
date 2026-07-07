@@ -1,0 +1,154 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &7516016171920494458
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2052008292685814509}
+  - component: {fileID: 856415520016680249}
+  m_Layer: 0
+  m_Name: ImageHolder
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2052008292685814509
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7516016171920494458}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 36.83817, y: 1.34678, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &856415520016680249
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7516016171920494458}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 230b081bcba2ff74aac21a681d653220, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ImageSelector
+  human:
+    Base: {fileID: -127796632948192886, guid: c14ce3e294f1eb944be4ddae81fa8c22, type: 3}
+    haircuts:
+    - {fileID: 6859414885340597944, guid: c14ce3e294f1eb944be4ddae81fa8c22, type: 3}
+    - {fileID: 2780297339813611869, guid: c14ce3e294f1eb944be4ddae81fa8c22, type: 3}
+    - {fileID: 5111002445853766593, guid: c14ce3e294f1eb944be4ddae81fa8c22, type: 3}
+    RightArm: {fileID: 5729599749407079854, guid: c14ce3e294f1eb944be4ddae81fa8c22, type: 3}
+    RightArmDamaged: {fileID: -7859350799903848335, guid: c14ce3e294f1eb944be4ddae81fa8c22, type: 3}
+    rightArmVisuals:
+    - {fileID: -910567816084364979, guid: c14ce3e294f1eb944be4ddae81fa8c22, type: 3}
+    - {fileID: 4614256558217653008, guid: 7e92f8e459fb3ff4c9969cd87427b969, type: 3}
+    LeftArm: {fileID: 3838866289542686317, guid: c14ce3e294f1eb944be4ddae81fa8c22, type: 3}
+    LeftArmDamaged: {fileID: -3622141819926946416, guid: c14ce3e294f1eb944be4ddae81fa8c22, type: 3}
+    LeftArmVisuals:
+    - {fileID: 2298452406684270089, guid: c14ce3e294f1eb944be4ddae81fa8c22, type: 3}
+    - {fileID: -2699613490101596884, guid: 7e92f8e459fb3ff4c9969cd87427b969, type: 3}
+    LeftLeg: {fileID: -5150505816270833056, guid: c14ce3e294f1eb944be4ddae81fa8c22, type: 3}
+    LeftLegDamaged: {fileID: -4219517573638792788, guid: c14ce3e294f1eb944be4ddae81fa8c22, type: 3}
+    LeftLegVisuals:
+    - {fileID: 7628437786919194827, guid: c14ce3e294f1eb944be4ddae81fa8c22, type: 3}
+    - {fileID: -8979977891916003048, guid: c14ce3e294f1eb944be4ddae81fa8c22, type: 3}
+    RightLeg: {fileID: 9177850274277174693, guid: c14ce3e294f1eb944be4ddae81fa8c22, type: 3}
+    RightLegDamaged: {fileID: -85658860730201243, guid: c14ce3e294f1eb944be4ddae81fa8c22, type: 3}
+    rightLegVisuals:
+    - {fileID: -2642181482382010826, guid: c14ce3e294f1eb944be4ddae81fa8c22, type: 3}
+    - {fileID: -3410772104222014237, guid: c14ce3e294f1eb944be4ddae81fa8c22, type: 3}
+  vampo:
+    Base: {fileID: -3264528103040937285, guid: 7df3e9f81fc96e445a53e9c8b604011c, type: 3}
+    haircuts:
+    - {fileID: -1552321993882261753, guid: 7df3e9f81fc96e445a53e9c8b604011c, type: 3}
+    - {fileID: -3557705608641522732, guid: 7df3e9f81fc96e445a53e9c8b604011c, type: 3}
+    - {fileID: 6015994091985103814, guid: 7df3e9f81fc96e445a53e9c8b604011c, type: 3}
+    RightArm: {fileID: -2569354372720642592, guid: 7df3e9f81fc96e445a53e9c8b604011c, type: 3}
+    RightArmDamaged: {fileID: 4133015070096463779, guid: 7df3e9f81fc96e445a53e9c8b604011c, type: 3}
+    rightArmVisuals:
+    - {fileID: -910567816084364979, guid: c14ce3e294f1eb944be4ddae81fa8c22, type: 3}
+    - {fileID: 4614256558217653008, guid: 7e92f8e459fb3ff4c9969cd87427b969, type: 3}
+    LeftArm: {fileID: -5585142096480354006, guid: 7df3e9f81fc96e445a53e9c8b604011c, type: 3}
+    LeftArmDamaged: {fileID: -4351283182470184734, guid: 7df3e9f81fc96e445a53e9c8b604011c, type: 3}
+    LeftArmVisuals:
+    - {fileID: 2298452406684270089, guid: c14ce3e294f1eb944be4ddae81fa8c22, type: 3}
+    - {fileID: -2699613490101596884, guid: 7e92f8e459fb3ff4c9969cd87427b969, type: 3}
+    LeftLeg: {fileID: -8153277206818882915, guid: 7df3e9f81fc96e445a53e9c8b604011c, type: 3}
+    LeftLegDamaged: {fileID: 9182206524965376956, guid: 7df3e9f81fc96e445a53e9c8b604011c, type: 3}
+    LeftLegVisuals:
+    - {fileID: 7628437786919194827, guid: c14ce3e294f1eb944be4ddae81fa8c22, type: 3}
+    - {fileID: -8979977891916003048, guid: c14ce3e294f1eb944be4ddae81fa8c22, type: 3}
+    RightLeg: {fileID: -151267093662693367, guid: 7df3e9f81fc96e445a53e9c8b604011c, type: 3}
+    RightLegDamaged: {fileID: 7401089519056599940, guid: 7df3e9f81fc96e445a53e9c8b604011c, type: 3}
+    rightLegVisuals:
+    - {fileID: -2642181482382010826, guid: c14ce3e294f1eb944be4ddae81fa8c22, type: 3}
+    - {fileID: -3410772104222014237, guid: c14ce3e294f1eb944be4ddae81fa8c22, type: 3}
+  fih:
+    Base: {fileID: 5905645954929542467, guid: 7df3e9f81fc96e445a53e9c8b604011c, type: 3}
+    haircuts:
+    - {fileID: -1552321993882261753, guid: 7df3e9f81fc96e445a53e9c8b604011c, type: 3}
+    - {fileID: -3557705608641522732, guid: 7df3e9f81fc96e445a53e9c8b604011c, type: 3}
+    - {fileID: 6015994091985103814, guid: 7df3e9f81fc96e445a53e9c8b604011c, type: 3}
+    RightArm: {fileID: -662583869836113151, guid: 7df3e9f81fc96e445a53e9c8b604011c, type: 3}
+    RightArmDamaged: {fileID: 2199547245720833975, guid: 7df3e9f81fc96e445a53e9c8b604011c, type: 3}
+    rightArmVisuals:
+    - {fileID: -910567816084364979, guid: c14ce3e294f1eb944be4ddae81fa8c22, type: 3}
+    - {fileID: 4614256558217653008, guid: 7e92f8e459fb3ff4c9969cd87427b969, type: 3}
+    LeftArm: {fileID: -5896466706490288257, guid: 7df3e9f81fc96e445a53e9c8b604011c, type: 3}
+    LeftArmDamaged: {fileID: 4142870246096179697, guid: 7df3e9f81fc96e445a53e9c8b604011c, type: 3}
+    LeftArmVisuals:
+    - {fileID: 2298452406684270089, guid: c14ce3e294f1eb944be4ddae81fa8c22, type: 3}
+    - {fileID: -2699613490101596884, guid: 7e92f8e459fb3ff4c9969cd87427b969, type: 3}
+    LeftLeg: {fileID: 8365904965967261472, guid: 7df3e9f81fc96e445a53e9c8b604011c, type: 3}
+    LeftLegDamaged: {fileID: 2399157881584372175, guid: 7df3e9f81fc96e445a53e9c8b604011c, type: 3}
+    LeftLegVisuals:
+    - {fileID: 7628437786919194827, guid: c14ce3e294f1eb944be4ddae81fa8c22, type: 3}
+    - {fileID: -8979977891916003048, guid: c14ce3e294f1eb944be4ddae81fa8c22, type: 3}
+    RightLeg: {fileID: -4299768575001681127, guid: 7df3e9f81fc96e445a53e9c8b604011c, type: 3}
+    RightLegDamaged: {fileID: 7988152669495438324, guid: 7df3e9f81fc96e445a53e9c8b604011c, type: 3}
+    rightLegVisuals:
+    - {fileID: -2642181482382010826, guid: c14ce3e294f1eb944be4ddae81fa8c22, type: 3}
+    - {fileID: -3410772104222014237, guid: c14ce3e294f1eb944be4ddae81fa8c22, type: 3}
+  slime:
+    Base: {fileID: -7994679089792504606, guid: 762fc39573c293c4e85c0c254561e77d, type: 3}
+    haircuts: []
+    RightArm: {fileID: 645657975335399316, guid: 762fc39573c293c4e85c0c254561e77d, type: 3}
+    RightArmDamaged: {fileID: -7904393389547334610, guid: 762fc39573c293c4e85c0c254561e77d, type: 3}
+    rightArmVisuals: []
+    LeftArm: {fileID: -8304773434121264769, guid: 762fc39573c293c4e85c0c254561e77d, type: 3}
+    LeftArmDamaged: {fileID: 8992418295053986853, guid: 762fc39573c293c4e85c0c254561e77d, type: 3}
+    LeftArmVisuals: []
+    LeftLeg: {fileID: 6317791383403647545, guid: 762fc39573c293c4e85c0c254561e77d, type: 3}
+    LeftLegDamaged: {fileID: -7551201878696616309, guid: 762fc39573c293c4e85c0c254561e77d, type: 3}
+    LeftLegVisuals: []
+    RightLeg: {fileID: 2848380272289180097, guid: 762fc39573c293c4e85c0c254561e77d, type: 3}
+    RightLegDamaged: {fileID: -4939896362867097127, guid: 762fc39573c293c4e85c0c254561e77d, type: 3}
+    rightLegVisuals: []
+  watcher:
+    Base: {fileID: 999822519118093100, guid: 762fc39573c293c4e85c0c254561e77d, type: 3}
+    haircuts: []
+    RightArm: {fileID: -1874909206440946626, guid: 762fc39573c293c4e85c0c254561e77d, type: 3}
+    RightArmDamaged: {fileID: 6162474137430177670, guid: 762fc39573c293c4e85c0c254561e77d, type: 3}
+    rightArmVisuals: []
+    LeftArm: {fileID: -7320667637068470875, guid: 762fc39573c293c4e85c0c254561e77d, type: 3}
+    LeftArmDamaged: {fileID: 929507424101035355, guid: 762fc39573c293c4e85c0c254561e77d, type: 3}
+    LeftArmVisuals: []
+    LeftLeg: {fileID: 9119334391876124948, guid: 762fc39573c293c4e85c0c254561e77d, type: 3}
+    LeftLegDamaged: {fileID: 127754396795085144, guid: 762fc39573c293c4e85c0c254561e77d, type: 3}
+    LeftLegVisuals: []
+    RightLeg: {fileID: 2824584228098090935, guid: 762fc39573c293c4e85c0c254561e77d, type: 3}
+    RightLegDamaged: {fileID: -2966401716177050217, guid: 762fc39573c293c4e85c0c254561e77d, type: 3}
+    rightLegVisuals: []
